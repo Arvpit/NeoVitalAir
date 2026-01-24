@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-primary">NeoVitalAir Pneumonia Detection</h1>
+    <p class="lead mt-3">
+        AI-powered pneumonia detection from chest X-ray images using
+        Convolutional Neural Networks.
+    </p>
+
+    <p class="mt-3 text-muted">
+        Upload a chest X-ray image and receive an instant AI-based analysis
+        to assist in early pneumonia detection.
+    </p>
+
+    <a href="/predict" class="btn btn-primary btn-lg mt-4">
+        Start Diagnosis
+    </a>
+</div>
+
+<hr class="my-5">
+
+<!-- HOW IT WORKS SECTION -->
+<div class="row text-center">
+    <h3 class="text-primary mb-4">How It Works</h3>
+
+    <div class="col-md-4">
+        <h5 class="fw-bold">1. Upload X-ray</h5>
+        <p class="text-muted">
+            Upload a valid chest X-ray image through the prediction interface.
+        </p>
+    </div>
+
+    <div class="col-md-4">
+        <h5 class="fw-bold">2. AI Analysis</h5>
+        <p class="text-muted">
+            The uploaded image is analyzed using a trained CNN deep learning model.
+        </p>
+    </div>
+
+    <div class="col-md-4">
+        <h5 class="fw-bold">3. Prediction Result</h5>
+        <p class="text-muted">
+            The system classifies the image as Normal or Pneumonia.
+        </p>
+    </div>
+</div>
+
+<hr class="my-5">
+
+<!-- KEY FEATURES -->
+<div class="row text-center">
+    <h3 class="text-primary mb-4">Key Features</h3>
+
+    <div class="col-md-3">
+        <p class="fw-bold">CNN-Based Model</p>
+        <p class="text-muted">Deep learning powered medical image analysis</p>
+    </div>
+
+    <div class="col-md-3">
+        <p class="fw-bold">Fast Prediction</p>
+        <p class="text-muted">Instant results after image upload</p>
+    </div>
+
+    <div class="col-md-3">
+        <p class="fw-bold">User Friendly</p>
+        <p class="text-muted">Simple and intuitive web interface</p>
+    </div>
+
+    <div class="col-md-3">
+        <p class="fw-bold">Secure Processing</p>
+        <p class="text-muted">Uploaded images are processed securely</p>
+    </div>
+</div>
+
+<hr class="my-5">
+
+{% endblock %}
